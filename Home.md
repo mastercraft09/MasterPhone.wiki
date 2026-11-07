@@ -1,27 +1,4 @@
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><h1>📱 MasterPhone – Guida per i giocatori</h1>
-<p>Benvenuto! <strong>MasterPhone</strong> mette in Minecraft <strong>un vero smartphone</strong>. Lo tieni in mano mentre giochi: fai foto e selfie,
-chiami gli amici e ci parli davvero, metti la sveglia, ascolti musica, guardi la mappa e molto altro.</p>
-<p>La mod si installa <strong>solo sul tuo PC</strong>: funziona in giocatore singolo e su qualsiasi server, senza installare niente sul server.
-L'unica eccezione sono le chiamate vocali (vedi <a href="https://claude.ai/chat/2b2e283b-69c7-436f-90ef-c853238d69fe#-telefono-chiamate-vere">Chiamate</a>).</p>
-<hr>
-<h2>Indice</h2>
-<ol>
-<li><a href="https://claude.ai/chat/2b2e283b-69c7-436f-90ef-c853238d69fe#-installazione">Installazione</a></li>
-<li><a href="https://claude.ai/chat/2b2e283b-69c7-436f-90ef-c853238d69fe#-primi-passi">Primi passi</a></li>
-<li><a href="https://claude.ai/chat/2b2e283b-69c7-436f-90ef-c853238d69fe#-scegliere-il-telefono">Scegliere il telefono</a></li>
-<li><a href="https://claude.ai/chat/2b2e283b-69c7-436f-90ef-c853238d69fe#-fotocamera">Fotocamera</a></li>
-<li><a href="https://claude.ai/chat/2b2e283b-69c7-436f-90ef-c853238d69fe#-telefono-chiamate-vere">Telefono: chiamate vere</a></li>
-<li><a href="https://claude.ai/chat/2b2e283b-69c7-436f-90ef-c853238d69fe#-voice-chat">Voice Chat</a></li>
-<li><a href="https://claude.ai/chat/2b2e283b-69c7-436f-90ef-c853238d69fe#-orologio-e-sveglie">Orologio e sveglie</a></li>
-<li><a href="https://claude.ai/chat/2b2e283b-69c7-436f-90ef-c853238d69fe#-le-altre-app">Le altre app</a></li>
-<li><a href="https://claude.ai/chat/2b2e283b-69c7-436f-90ef-c853238d69fe#-personalizzare-il-telefono">Personalizzare il telefono</a></li>
-<li><a href="https://claude.ai/chat/2b2e283b-69c7-436f-90ef-c853238d69fe#-se-il-gioco-va-lento">Se il gioco va lento</a></li>
-<li><a href="https://claude.ai/chat/2b2e283b-69c7-436f-90ef-c853238d69fe#-tutti-i-tasti">Tutti i tasti</a></li>
-<li><a href="https://claude.ai/chat/2b2e283b-69c7-436f-90ef-c853238d69fe#-domande-frequenti">Domande frequenti</a></li>
-</ol>
-<hr>
+
 <h2>📦 Installazione</h2>
 <ol>
 <li>Installa <strong>Fabric Loader</strong> per la tua versione di Minecraft.</li>
