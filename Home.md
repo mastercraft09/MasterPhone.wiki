@@ -1,57 +1,3 @@
-
-<h2>📦 Installazione</h2>
-<ol>
-<li>Installa <strong>Fabric Loader</strong> per la tua versione di Minecraft.</li>
-<li>Metti nella cartella <code>mods</code>:
-<ul>
-<li><strong>MasterPhone</strong> (il jar giusto per la tua versione di Minecraft),</li>
-<li><strong>Fabric API</strong>.</li>
-</ul>
-</li>
-<li><em>(Facoltativo)</em> Aggiungi <strong>Simple Voice Chat</strong> se vuoi chiamare gli amici a voce.</li>
-<li>Avvia il gioco ed entra in un mondo.</li>
-</ol>
-
-Versione di Minecraft | File da scaricare | Java
--- | -- | --
-26.1 – 26.2 | masterphone-mc26-...jar | 25
-1.21.6 – 1.21.11 | il jar con la tua versione nel nome | 21
-
-
-<p>Puoi cambiare i tasti principali in <em>Impostazioni</em>.</p>
-<hr>
-<h2>❓ Domande frequenti</h2>
-<p><strong>Devo installarla sul server?</strong>
-No. MasterPhone funziona solo dal tuo PC. Solo per le chiamate serve che il server abbia Simple Voice Chat.</p>
-<p><strong>Chiamo un amico ma non succede niente.</strong>
-Leggi l'avviso che compare sul telefono:</p>
-<ul>
-<li><em>"Voice Chat non è collegato"</em>: il server non ha Simple Voice Chat, oppure la voce non si è ancora collegata (guarda l'icona di Voice Chat in gioco);</li>
-<li><em>"Il gruppo non è stato creato"</em>: sul server i gruppi di Voice Chat sono disattivati;</li>
-<li><em>"Non è online"</em>: il giocatore non è sul server.</li>
-</ul>
-<p><strong>Il mio amico non vede la chiamata sul telefono.</strong>
-Probabilmente non ha MasterPhone: gli arriva l'invito di Voice Chat in chat, basta cliccarlo.</p>
-<p><strong>Dove sono le mie foto?</strong>
-Nella cartella <code>screenshots</code> di Minecraft e nell'app Galleria.</p>
-<p><strong>Dove sono le registrazioni delle chiamate?</strong>
-In <code>config/masterphone/recordings</code>. Le ascolti anche nell'app Telefono → <strong>Segreteria</strong>.</p>
-<p><strong>Il teletrasporto delle Mappe non funziona.</strong>
-Ti servono i permessi per usare <code>/tp</code> (in giocatore singolo devi avere i trucchi attivi).</p>
-<p><strong>La fotocamera non mi lascia cliccare i pulsanti.</strong>
-In fotocamera il mouse serve a guardarsi intorno: premi il <strong>tasto destro</strong> o <strong>Tab</strong> per avere il cursore.</p>
-<hr>
-<p><em>MasterPhone è un progetto amatoriale e non è affiliato ad Apple, Samsung o Mojang. Gli stili "iOS" e "One UI" sono solo ispirati ai telefoni veri.</em></p></body></html><!--EndFragment-->
-</body>
-# 📱 MasterPhone – Guida per i giocatori
-
-Benvenuto! **MasterPhone** mette in Minecraft **un vero smartphone**. Lo tieni in mano mentre giochi: fai foto e selfie,
-chiami gli amici e ci parli davvero, metti la sveglia, ascolti musica, guardi la mappa e molto altro.
-
-La mod si installa **solo sul tuo PC**: funziona in giocatore singolo e su qualsiasi server, senza installare niente sul server.
-L'unica eccezione sono le chiamate vocali
----
-
 ## 📦 Installazione
 
 1. Installa **Fabric Loader** per la tua versione di Minecraft.
@@ -70,9 +16,11 @@ L'unica eccezione sono le chiamate vocali
 
 ## 👋 Primi passi
 
-- Premi **P** per tirare fuori il telefono. Premi di nuovo **P** (o **Esc**) per metterlo via (se non si apre clicca **o** e cambia tasto.
+- Premi **P** per tirare fuori il telefono. Premi di nuovo **P** (o **Esc**) per metterlo via.
 - Il telefono parte **bloccato**: clicca sulla schermata di blocco o scorri verso l'alto per sbloccarlo.
-- Clicca un'icona per aprire un'app. Per tornare alla Home usa la barretta in basso, oppure **Esc** o **V** per tornare indietro.
+- Clicca un'icona per aprire un'app. Per tornare alla Home usa la barretta in basso, oppure **Esc** per tornare indietro.
+- **Puoi camminare con il telefono aperto**: WASD, salto e accovacciamento funzionano anche con il telefono in mano.
+- Tieni premuto **Alt sinistro** per liberare il cursore quando il telefono è in mano mentre giochi.
 - Trascina dall'alto dello schermo verso il basso per aprire le **notifiche** e il **centro di controllo** (torcia, non disturbare, luminosità…).
 
 > 💡 Se c'è un'app aperta e chiudi il telefono, la prossima volta la ritrovi lì.
@@ -217,7 +165,7 @@ suoneria, dopo quanti secondi smette di squillare, la risposta automatica, il me
 
 | App | A cosa serve |
 |---|---|
-| 💬 **Messaggi** | La chat del server divisa in conversazioni, con i messaggi privati e le notifiche |
+| 💬 **Messaggi** | La chat del server divisa in conversazioni, con i messaggi privati e le notifiche (vedi sotto) |
 | 🗺 **GPS / Mappe** | Mappa dei dintorni, i tuoi **luoghi salvati** e il teletrasporto (se hai i permessi per `/tp`) |
 | 🖼 **Galleria** | Tutte le tue foto e i tuoi screenshot |
 | 🎵 **Onda** | Lettore musicale: metti i tuoi MP3/OGG e ascoltali mentre giochi |
@@ -258,7 +206,8 @@ Puoi riaccenderle quando vuoi con **Attiva tutte le app**.
 | Tasto | Azione |
 |---|---|
 | **P** | Apri / chiudi il telefono · rispondi a una chiamata |
-| **Esc** / **V** | Indietro |
+| **Esc** | Indietro |
+| **L** · **V** · **F** | Blocca · retro del telefono · apri/chiudi pieghevole |
 | **Alt sinistro** | Cursore libero con il telefono in mano |
 | **WASD, Spazio, Shift** | Muoversi anche con il telefono aperto |
 | **Fotocamera** | |
@@ -271,7 +220,9 @@ Puoi riaccenderle quando vuoi con **Attiva tutte le app**.
 | **C** | Telefono al centro / in basso a destra |
 | **G** | Cambia griglia |
 
-Puoi cambiare i tasti principali in *Impostazioni*.
+**Tutti questi tasti si cambiano** nelle impostazioni generali della mod: premi **O** → **Gioco e controlli**. Ci sono le sezioni *Tasti rapidi*, *Nel telefono*, *Fotocamera* e *Chiamate*: clicca un tasto e premi quello nuovo (Canc lo toglie). Se due azioni usano lo stesso tasto, te lo segnala.
+
+Nella sezione *Chiamate* puoi anche scegliere dei tasti per **rispondere, riattaccare e mettere in muto senza aprire il telefono**.
 
 ---
 
@@ -304,3 +255,12 @@ In fotocamera il mouse serve a guardarsi intorno: premi il **tasto destro** o **
 ---
 
 *MasterPhone è un progetto amatoriale e non è affiliato ad Apple, Samsung o Mojang. Gli stili "iOS" e "One UI" sono solo ispirati ai telefoni veri.*
+
+
+## 💬 Come l'app Messaggi riconosce i privati
+
+- **Messaggi che ricevi**: la mod riconosce i formati più usati dai server, per esempio `[Steve ➜ Tu]: ciao`,
+  `[Steve -> me]: ciao`, `Steve whispers to you: ciao`. Conta la parola subito prima di `]:`: se è **tu, te, me, io, you**
+  o il tuo nome, il messaggio è un privato di Steve. Le frasi normali della chat globale ("Steve: tu sei forte") restano nella chat globale.
+- **Messaggi che mandi**: quando scrivi in chat `/msg`, `/tell`, `/w`, `/whisper`, `/m`, `/pm`, `/dm` o `/r`, il messaggio
+  finisce subito nella conversazione con quel giocatore, anche se non l'hai mandato dal telefono.
