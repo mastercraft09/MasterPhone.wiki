@@ -1,4 +1,16 @@
-## 📦 Installazione
+
+<img width="317" height="648" alt="image" src="https://github.com/user-attachments/assets/0ea93e44-6d28-4447-81f8-861a447900ef" />
+
+
+<img width="587" height="643" alt="image" src="https://github.com/user-attachments/assets/8202c0a4-cef7-42fd-a708-f038439be63f" />
+
+<img width="468" height="654" alt="image" src="https://github.com/user-attachments/assets/aa8281a6-2f53-48ba-8288-0f5d87886bb9" />
+
+<img width="318" height="651" alt="image" src="https://github.com/user-attachments/assets/bb249967-20f4-4a3a-97cf-5bbed080807d" />
+
+
+
+# 📦 Installazione
 
 1. Installa **Fabric Loader** per la tua versione di Minecraft.
 2. Metti nella cartella `mods`:
